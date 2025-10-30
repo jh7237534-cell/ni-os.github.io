@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aprende y Juega</title>
+<link rel="stylesheet" href="aprende.css" />
+</head>
+<body>
+
+<div class="Titulo">APRENDE Y JUEGA</div>
+
+<nav class="menu">
+        <a href="dibujar.html">🎨 Dibujos</a>
+        <a href="aprender.html">📚 Aprender</a>
+        <a href="rompecabezas.html">🧩 rompecabezas</a>
+</nav>
+
+<section class="juegos">
+<div class="juego">
+<div style="flex:1">
+<h2>🧩 Sopa de Letras</h2>
+
+<div class="dificultad">
+        <label for="nivel">Selecciona dificultad:</label>
+        <select id="nivel">
+        <option value="facil">Fácil (8x8)</option>
+        <option value="media">Media (10x10)</option>
+        <option value="dificil">Difícil (12x12)</option>
+        </select>
+</div>
+
+<table class="sopa" id="sopa" aria-label="Sopa de letras"></table>
+</div>
+
+<div id="lista-palabras-container">
+        <h3>🔍 Palabras a encontrar:</h3>
+                <ul id="lista-palabras"></ul>
+</div>
+</div>
+</section>
+
+<div id="felicitacion" role="dialog" aria-hidden="true">
+<div class="contenido-felicitacion">
+        <div class="texto">🎉 ¡FELICIDADES! 🎉<br>¡Encontraste todas las palabras! ⭐🚀
+        <img src="minion.gif" alt="Minion celebrando" style="width:120px; margin-top:12px;">
+        <button id="cerrar-felicitacion">Cerrar ✖</button></div>
+</div>
+</div>
+
+<script src="aprende.js"></script>
+</body>
+</html>

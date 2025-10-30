@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disfruta y Juega</title>
+<link rel="stylesheet" href="dibujar.css">
+</head>
+<body>
+
+<div class="Titulo">DISFRUTA Y dibuja  🎨</div>
+
+<nav class="menu">
+    <a href="Index.html">🎨 Dibujos</a>
+    <a href="aprender.html">📚 Aprender</a>
+    <a href="rompecabezas.html">🧩 rompecabezas</a>
+</nav>
+
+<div class="toolbar">
+    <label>🎨 Color:
+        <input type="color" id="colorPicker">
+    </label>
+    <label>🖌️ Grosor:
+        <input type="range" id="sizePicker" min="2" max="40" value="5">
+    </label>
+
+    <div class="botones-dibujo">
+        <button id="drawBtn" class="btn-fancy draw">✏️ Dibujar</button>
+        <button id="eraseBtn" class="btn-fancy erase">🧼 Borrar</button>
+
+        <select id="stamps" class="btn-fancy select">
+            <option value="">✨ Sellos</option>
+            <option value="⭐">⭐ Estrella</option>
+            <option value="❤️">❤️ Corazón</option>
+            <option value="🐾">🐾 Huellita</option>
+        </select>
+
+        <button id="saveBtn" class="btn-fancy save">💾 Guardar</button>
+    </div>
+</div>
+
+<div class="draw-area">
+    <canvas id="canvas"></canvas>
+</div>
+
+<script src="dibujar.js"></script>
+</body>
+</html>

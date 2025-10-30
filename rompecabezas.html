@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="rompecabezas.css">
+</head>
+<body>
+    <div class="Titulo">APRENDE Y JUEGA</div>
+
+<nav class="menu">
+    <a href="dibujar.html">🎨 Dibujos</a>
+    <a href="aprender.html">📚 Aprender</a>
+</nav>
+
+<div class="controls">
+    <h2>Rompecabezas</h2>
+    <label>Filas:<input id="rows" type="number" min="2" max="8" value="3"></label>
+    <label>Columnas:<input id="cols" type="number" min="2" max="8" value="3"></label>
+    <label>Espacio:<input id="gap" type="number" min="0" max="40" value="8"></label>
+    <label>Subir imagen:<input id="file" type="file" accept="image/*"></label>
+    <button id="shuffleBtn">Mezclar</button>
+    <button id="resetBtn">Reset</button>
+    <p class="status" id="status">Esperando...</p>
+</div>
+
+<div class="board-wrap">
+    <div id="board"></div>
+    <div class="actions">
+    <button id="solveBtn">Resolver</button>
+    <span id="msg"></span>
+    </div>
+</div>
+
+
+
+<script src="rompecabezas.js"></script>
+</body>
+</html>
